@@ -1,4 +1,3 @@
-"""Практикум. Запуск: python concurrency.py 1 4 15 или python concurrency.py all."""
 import argparse
 import asyncio
 import math
